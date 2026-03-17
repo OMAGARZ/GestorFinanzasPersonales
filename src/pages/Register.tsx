@@ -14,7 +14,7 @@ const Register = () => {
 
   const handleRegister = async () => {
     try {
-      const response = await axios.post('http://localhost:3001/register', {
+      const response = await axios.post('http://localhost:3001/register', { //Peticion post al backend para registrar un nuevo usuario
         nombre_usuario: nombreUsuario,
         email,
         password,
